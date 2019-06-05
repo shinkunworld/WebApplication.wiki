@@ -1,7 +1,7 @@
 ## CMD 명령어 모음
 
 
-[유틸리티 실행]
+[유틸리티 실행]<br>
 CALC 계산기
 CHARMAP 문자표
 CLEANMGR 디스크 정리 
@@ -19,7 +19,8 @@ REGEDIT 레지스트리 편집기
 SIGVERIF 장치 드라이버 디지털 서명 검사
 TASKMGR 작업 관리자
 WRITE 워드패드
-[제어판]
+<br>
+[제어판]<br>
 APPIWIZ.CPL 프로그램 추가 및 제거
 CONTROL 제어판
 CONTROL DESKTOP 개인 설정
@@ -42,8 +43,8 @@ TIMEDATE.CPL 날짜 및 시간 등록정보
 UTILMAN 접근성 센터 
 WINVER 윈도우 정보 
 WSCUI.CPL 관리 센터 
-[서비스]
-
+<br>
+[서비스]<br>
 COMPMGMT 컴퓨터 관리
 CONTROL ADMINTOOLS 관리 도구
 CONTROL SCHEDTASKS 작업 스케줄러
@@ -60,7 +61,8 @@ SERTMGR 인증서
 SERVICES.MSC 서비스
 SYSKEY 윈도우 계정 데이터베이스 보안
 VERIFIER 드라이버 확인 프로그램 관리자
-[도스 명령어]
+<br>
+[도스 명령어]<br>
 ATTRIB 파일 특성 보기 및 변경
 CALL 외부 프로그램 호출(내부에서 처리)
 CD 현재 디렉터리나 드라이브 이름을 보여주거나 변경
